@@ -41,20 +41,20 @@
               atk
               at-spi2-atk
               libdrm
-              libx11
-              libxcomposite
-              libxdamage
-              libxrandr
-              libxext
-              libxfixes
-              libxrender
-              libxcb
-              libxi
-              libxscrnsaver
-              libxcursor
-              libxtst
-              libxshmfence
-              libxkbfile
+              xorg.libX11
+              xorg.libXcomposite
+              xorg.libXdamage
+              xorg.libXrandr
+              xorg.libXext
+              xorg.libXfixes
+              xorg.libXrender
+              xorg.libxcb
+              xorg.libXi
+              xorg.libXScrnSaver
+              xorg.libXcursor
+              xorg.libXtst
+              xorg.libxshmfence
+              xorg.libxkbfile
               nss
               nspr
               alsa-lib
