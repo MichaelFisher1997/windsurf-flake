@@ -18,11 +18,11 @@
         packages = {
           windsurf = pkgs.stdenv.mkDerivation rec {
             pname = "windsurf";
-            version = "1.9600.41";
+            version = "2.1.32";
 
             src = pkgs.fetchurl {
-              url = "https://windsurf-stable.codeiumdata.com/linux-x64/stable/f90ca8311d630b9b77e7537222ecfce0a0ac990b/Windsurf-linux-x64-1.9600.41.tar.gz";
-              sha256 = "0qirjgq3j0102nf8ggfhj76yzv8cqbl1cniz747f8ldws3dfkjdq";
+              url = "https://windsurf-stable.codeiumdata.com/linux-x64/stable/63e54ba26dd2a1b975c172966dff80bad8ae74c7/Windsurf-linux-x64-2.1.32.tar.gz";
+              sha256 = "09nnailrcw757rk8iz9rqj0r6cbrky196v9j46mgx1469xjd3f5j";
             };
 
             nativeBuildInputs = with pkgs; [
